@@ -1,0 +1,1142 @@
+name = "Art Book Next (ArcherOS)"
+version = "2.5.0"
+license = "CC BY-NC-SA 4.0"
+min_launcher = "0.6.2"
+default_view = "lista"
+
+background = "$bg"
+surface = "$surface"
+surface_elevated = "$surface2"
+border = "$border"
+badge = "$border"
+text = "$text"
+text_secondary = "$text2"
+muted = "$muted"
+dim = "$dim"
+accent = "$accent"
+accent_text = "$accent_text"
+accent_text_secondary = "$accent_text2"
+
+font = "fonts/Oxygen-Regular.ttf"
+font_semibold = "fonts/Oxygen-Bold.ttf"
+font_bold = "fonts/Oxygen-Bold.ttf"
+font_hinting = "light"
+corners = 0
+shadow = "none"
+
+[vars]
+meta = 1
+meta_icone = 0.3
+shot_y = 0.1208
+shot_h = 0.5417
+logo_y = 0.381
+logo_sy = 0.389
+logo_hy1 = 0.37475
+logo_hy2 = 0.38725
+logo_menu = "#FFFFFF"
+logo_sombra = 0.55
+halo = 0
+status_cor = "#EEEEEE"
+status_sombra = "#000000"
+bg = "#000000"
+surface = "#111111"
+surface2 = "#23262F"
+border = "#2E313B"
+text = "#FFFFFF"
+text2 = "#BBBBBB"
+muted = "#888888"
+dim = "#555555"
+accent = "#EEEEEE"
+accent_text = "#111111"
+accent_text2 = "#333333"
+fundo_img = "fundos/mosaico.png"
+fundo_op = 0
+tinta = "#FFFFFF"
+painel = "#0D141CFF"
+painel2 = "#23262FFF"
+lista_off = "#FFFFFF33"
+lista_on = "#FFFFFF"
+txt_info = "#FFFFFFEE"
+info_dim = "#FFFFFF66"
+logo_tint = "#FFFFFF"
+icone = "#FFFFFF"
+arts = "arts"
+passo = 0.334375
+visiveis = 4
+tom = "#D1D1D1"
+tom_sel = "#D1D1D1"
+conta = 1
+relogio = 0
+bateria = 1
+veu = 0.55
+
+[options.a-fundo]
+name = { pt_BR = "Tema e fundo", en = "Theme and background", es = "Tema y fondo" }
+default = "escuro"
+order = ["estrelas", "escuro", "claro", "mosaico", "mosaico-claro", "videogames-claro", "ondas"]
+
+[options.a-fundo.choices.escuro]
+name = { pt_BR = "Escuro", en = "Dark", es = "Oscuro" }
+vars = { bg = "#000000", surface = "#111111", surface2 = "#23262F", border = "#2E313B", text = "#FFFFFF", text2 = "#BBBBBB", muted = "#888888", dim = "#555555", accent = "#EEEEEE", accent_text = "#111111", accent_text2 = "#333333", fundo_img = "fundos/mosaico.png", fundo_op = 0, tinta = "#FFFFFF", painel = "#0D141CFF", painel2 = "#23262FFF", lista_off = "#FFFFFF33", lista_on = "#FFFFFF", txt_info = "#FFFFFFEE", info_dim = "#FFFFFF66", logo_tint = "#FFFFFF", icone = "#FFFFFF" }
+
+[options.a-fundo.choices.claro]
+name = { pt_BR = "Claro", en = "Light", es = "Light" }
+vars = { bg = "#F4F4EF", surface = "#FFFFFF", surface2 = "#E6E6E0", border = "#C9C9C2", text = "#141418", text2 = "#404048", muted = "#6A6A72", dim = "#9A9AA0", accent = "#24242C", accent_text = "#FFFFFF", accent_text2 = "#DDDDDD", fundo_img = "fundos/mosaico.png", fundo_op = 0, tinta = "#2A2A33", painel = "#FFFFFFD9", painel2 = "#E2E2DCE6", lista_off = "#00000066", lista_on = "#000000", txt_info = "#202026", info_dim = "#00000099", logo_tint = "#26262E", icone = "#26262E", status_cor = "#1A1A20", status_sombra = "#FFFFFF", logo_menu = "#1A1A20", logo_sombra = 0, halo = 1 }
+
+[options.a-fundo.choices.mosaico]
+name = { pt_BR = "Mosaico", en = "Mosaic", es = "Mosaic" }
+vars = { bg = "#0E1018", surface = "#1E2028", surface2 = "#2F3138", border = "#3B3D43", text = "#FFFFFF", text2 = "#BBBBBB", muted = "#888888", dim = "#555555", accent = "#EEEEEE", accent_text = "#111111", accent_text2 = "#333333", fundo_img = "fundos/mosaico.png", fundo_op = 1.0, tinta = "#9DB4FF", painel = "#1A1B23D9", painel2 = "#2D2F36E6", lista_off = "#FFFFFF40", lista_on = "#FFFFFF", txt_info = "#FFFFFFEE", info_dim = "#FFFFFF80", logo_tint = "#FFFFFF", icone = "#FFFFFF" }
+
+[options.a-fundo.choices.mosaico-claro]
+name = { pt_BR = "Mosaico claro", en = "Mosaic light", es = "Mosaico claro" }
+vars = { bg = "#F2F2EE", surface = "#FFFFFF", surface2 = "#E6E6E0", border = "#C9C9C2", text = "#141418", text2 = "#404048", muted = "#6A6A72", dim = "#9A9AA0", accent = "#24242C", accent_text = "#FFFFFF", accent_text2 = "#DDDDDD", fundo_img = "fundos/mosaico.png", fundo_op = 1.0, tinta = "#4A5578", painel = "#FFFFFFD9", painel2 = "#E2E2DCE6", lista_off = "#00000066", lista_on = "#000000", txt_info = "#202026", info_dim = "#00000099", logo_tint = "#26262E", icone = "#26262E", status_cor = "#1A1A20", status_sombra = "#FFFFFF", logo_menu = "#1A1A20", logo_sombra = 0, halo = 1 }
+
+[options.a-fundo.choices.videogames-claro]
+name = { pt_BR = "Videogames claro", en = "Video games light", es = "Videojuegos claro" }
+vars = { bg = "#F3F0FA", surface = "#FFFFFF", surface2 = "#E6E6E0", border = "#C9C9C2", text = "#141418", text2 = "#404048", muted = "#6A6A72", dim = "#9A9AA0", accent = "#24242C", accent_text = "#FFFFFF", accent_text2 = "#DDDDDD", fundo_img = "fundos/videogames.png", fundo_op = 1.0, tinta = "#5B3FA0", painel = "#FFFFFFD9", painel2 = "#E2E2DCE6", lista_off = "#00000066", lista_on = "#000000", txt_info = "#202026", info_dim = "#00000099", logo_tint = "#26262E", icone = "#26262E", status_cor = "#1A1A20", status_sombra = "#FFFFFF", logo_menu = "#1A1A20", logo_sombra = 0, halo = 1 }
+
+[options.a-fundo.choices.estrelas]
+name = { pt_BR = "Estrelas", en = "Starfield", es = "Estrellas" }
+vars = { bg = "#05060F", surface = "#16171F", surface2 = "#282830", border = "#34353C", text = "#FFFFFF", text2 = "#BBBBBB", muted = "#888888", dim = "#555555", accent = "#EEEEEE", accent_text = "#111111", accent_text2 = "#333333", fundo_img = "fundos/estrelas.png", fundo_op = 1.0, tinta = "#FFFFFF", painel = "#11121BD9", painel2 = "#25262EE6", lista_off = "#FFFFFF40", lista_on = "#FFFFFF", txt_info = "#FFFFFFEE", info_dim = "#FFFFFF80", logo_tint = "#FFFFFF", icone = "#FFFFFF" }
+
+[options.a-fundo.choices.ondas]
+name = { pt_BR = "Ondas", en = "Waves", es = "Olas" }
+vars = { bg = "#06182C", surface = "#17283A", surface2 = "#283849", border = "#354354", text = "#FFFFFF", text2 = "#BBBBBB", muted = "#888888", dim = "#555555", accent = "#EEEEEE", accent_text = "#111111", accent_text2 = "#333333", fundo_img = "fundos/ondas.png", fundo_op = 1.0, tinta = "#5BC8FF", painel = "#122336D9", painel2 = "#263647E6", lista_off = "#FFFFFF40", lista_on = "#FFFFFF", txt_info = "#FFFFFFEE", info_dim = "#FFFFFF80", logo_tint = "#FFFFFF", icone = "#FFFFFF" }
+
+[options.b-cor]
+name = { pt_BR = "Cor dos desenhos do fundo", en = "Background pattern color", es = "Color del dibujo de fondo" }
+default = "padrao"
+order = ["padrao", "branco", "azul", "ciano", "verde", "amarelo", "laranja", "vermelho", "rosa", "roxo"]
+
+[options.b-cor.choices.padrao]
+name = { pt_BR = "Original", en = "Original", es = "Original" }
+
+[options.b-cor.choices.branco]
+name = { pt_BR = "Branco / cinza", en = "White / grey", es = "Blanco / gris" }
+[options.b-cor.choices.branco.with.a-fundo.mosaico]
+tinta = "#FFFFFF"
+[options.b-cor.choices.branco.with.a-fundo.mosaico-claro]
+tinta = "#55555E"
+[options.b-cor.choices.branco.with.a-fundo.videogames-claro]
+tinta = "#55555E"
+[options.b-cor.choices.branco.with.a-fundo.estrelas]
+tinta = "#FFFFFF"
+[options.b-cor.choices.branco.with.a-fundo.ondas]
+tinta = "#FFFFFF"
+
+[options.b-cor.choices.azul]
+name = { pt_BR = "Azul", en = "Blue", es = "Blue" }
+[options.b-cor.choices.azul.with.a-fundo.mosaico]
+tinta = "#5A8CFF"
+[options.b-cor.choices.azul.with.a-fundo.mosaico-claro]
+tinta = "#1F4FBF"
+[options.b-cor.choices.azul.with.a-fundo.videogames-claro]
+tinta = "#1F4FBF"
+[options.b-cor.choices.azul.with.a-fundo.estrelas]
+tinta = "#5A8CFF"
+[options.b-cor.choices.azul.with.a-fundo.ondas]
+tinta = "#5A8CFF"
+
+[options.b-cor.choices.ciano]
+name = { pt_BR = "Ciano", en = "Cyan", es = "Cian" }
+[options.b-cor.choices.ciano.with.a-fundo.mosaico]
+tinta = "#4DEBFF"
+[options.b-cor.choices.ciano.with.a-fundo.mosaico-claro]
+tinta = "#00758A"
+[options.b-cor.choices.ciano.with.a-fundo.videogames-claro]
+tinta = "#00758A"
+[options.b-cor.choices.ciano.with.a-fundo.estrelas]
+tinta = "#4DEBFF"
+[options.b-cor.choices.ciano.with.a-fundo.ondas]
+tinta = "#4DEBFF"
+
+[options.b-cor.choices.verde]
+name = { pt_BR = "Verde", en = "Green", es = "Green" }
+[options.b-cor.choices.verde.with.a-fundo.mosaico]
+tinta = "#5CFF9A"
+[options.b-cor.choices.verde.with.a-fundo.mosaico-claro]
+tinta = "#1C7A3E"
+[options.b-cor.choices.verde.with.a-fundo.videogames-claro]
+tinta = "#1C7A3E"
+[options.b-cor.choices.verde.with.a-fundo.estrelas]
+tinta = "#5CFF9A"
+[options.b-cor.choices.verde.with.a-fundo.ondas]
+tinta = "#5CFF9A"
+
+[options.b-cor.choices.amarelo]
+name = { pt_BR = "Amarelo", en = "Yellow", es = "Amarillo" }
+[options.b-cor.choices.amarelo.with.a-fundo.mosaico]
+tinta = "#FFE066"
+[options.b-cor.choices.amarelo.with.a-fundo.mosaico-claro]
+tinta = "#8A6D00"
+[options.b-cor.choices.amarelo.with.a-fundo.videogames-claro]
+tinta = "#8A6D00"
+[options.b-cor.choices.amarelo.with.a-fundo.estrelas]
+tinta = "#FFE066"
+[options.b-cor.choices.amarelo.with.a-fundo.ondas]
+tinta = "#FFE066"
+
+[options.b-cor.choices.laranja]
+name = { pt_BR = "Laranja", en = "Orange", es = "Naranja" }
+[options.b-cor.choices.laranja.with.a-fundo.mosaico]
+tinta = "#FF9F45"
+[options.b-cor.choices.laranja.with.a-fundo.mosaico-claro]
+tinta = "#B5540A"
+[options.b-cor.choices.laranja.with.a-fundo.videogames-claro]
+tinta = "#B5540A"
+[options.b-cor.choices.laranja.with.a-fundo.estrelas]
+tinta = "#FF9F45"
+[options.b-cor.choices.laranja.with.a-fundo.ondas]
+tinta = "#FF9F45"
+
+[options.b-cor.choices.vermelho]
+name = { pt_BR = "Vermelho", en = "Red", es = "Rojo" }
+[options.b-cor.choices.vermelho.with.a-fundo.mosaico]
+tinta = "#FF5964"
+[options.b-cor.choices.vermelho.with.a-fundo.mosaico-claro]
+tinta = "#B01E2C"
+[options.b-cor.choices.vermelho.with.a-fundo.videogames-claro]
+tinta = "#B01E2C"
+[options.b-cor.choices.vermelho.with.a-fundo.estrelas]
+tinta = "#FF5964"
+[options.b-cor.choices.vermelho.with.a-fundo.ondas]
+tinta = "#FF5964"
+
+[options.b-cor.choices.rosa]
+name = { pt_BR = "Rosa", en = "Pink", es = "Pink" }
+[options.b-cor.choices.rosa.with.a-fundo.mosaico]
+tinta = "#FF7AD0"
+[options.b-cor.choices.rosa.with.a-fundo.mosaico-claro]
+tinta = "#B0247E"
+[options.b-cor.choices.rosa.with.a-fundo.videogames-claro]
+tinta = "#B0247E"
+[options.b-cor.choices.rosa.with.a-fundo.estrelas]
+tinta = "#FF7AD0"
+[options.b-cor.choices.rosa.with.a-fundo.ondas]
+tinta = "#FF7AD0"
+
+[options.b-cor.choices.roxo]
+name = { pt_BR = "Roxo", en = "Purple", es = "Morado" }
+[options.b-cor.choices.roxo.with.a-fundo.mosaico]
+tinta = "#B58CFF"
+[options.b-cor.choices.roxo.with.a-fundo.mosaico-claro]
+tinta = "#5B2FB0"
+[options.b-cor.choices.roxo.with.a-fundo.videogames-claro]
+tinta = "#5B2FB0"
+[options.b-cor.choices.roxo.with.a-fundo.estrelas]
+tinta = "#B58CFF"
+[options.b-cor.choices.roxo.with.a-fundo.ondas]
+tinta = "#B58CFF"
+
+[options.d-espaco]
+name = { pt_BR = "Espaço entre imagens", en = "Artwork spacing", es = "Espacio entre imágenes" }
+default = "padrao"
+order = ["padrao", "menor", "super"]
+
+[options.d-espaco.choices.padrao]
+name = { pt_BR = "Padrão", en = "Default", es = "Normal" }
+[options.d-espaco.choices.padrao.with.a-fundo.claro]
+tom = "#FFFFFF"
+tom_sel = "#FFFFFF"
+[options.d-espaco.choices.padrao.with.a-fundo.mosaico-claro]
+tom = "#FFFFFF"
+tom_sel = "#FFFFFF"
+[options.d-espaco.choices.padrao.with.a-fundo.videogames-claro]
+tom = "#FFFFFF"
+tom_sel = "#FFFFFF"
+
+[options.d-espaco.choices.menor]
+name = { pt_BR = "Menor", en = "Compact", es = "Menor" }
+vars = { passo = 0.275, visiveis = 6, tom = "#999999", tom_sel = "#FFFFFF" }
+
+[options.d-espaco.choices.super]
+name = { pt_BR = "Super compacto", en = "Super Compact", es = "Súper compacto" }
+vars = { passo = 0.2421875, visiveis = 7, tom = "#999999", tom_sel = "#FFFFFF" }
+
+[options.e-relogio]
+name = { pt_BR = "Ocultar relógio", en = "Hide Clock", es = "Ocultar reloj" }
+default = "ocultar"
+order = ["ocultar", "mostrar"]
+
+[options.e-relogio.choices.ocultar]
+name = { pt_BR = "Sim", en = "On", es = "Sí" }
+vars = { relogio = 0 }
+
+[options.e-relogio.choices.mostrar]
+name = { pt_BR = "Não", en = "Off", es = "No" }
+vars = { relogio = 1 }
+
+[options.f-bateria]
+name = { pt_BR = "Ocultar bateria", en = "Hide Battery", es = "Ocultar batería" }
+default = "mostrar"
+order = ["ocultar", "mostrar"]
+
+[options.f-bateria.choices.ocultar]
+name = { pt_BR = "Sim", en = "On", es = "Sí" }
+vars = { bateria = 0 }
+
+[options.f-bateria.choices.mostrar]
+name = { pt_BR = "Não", en = "Off", es = "No" }
+vars = { bateria = 1 }
+
+[options.g-estilo]
+name = { pt_BR = "Estilo do menu", en = "Menu Style", es = "Estilo del menú" }
+default = "artbook"
+order = ["artbook", "pixel"]
+
+[options.g-estilo.choices.artbook]
+name = { pt_BR = "Art Book", en = "Art Book", es = "Art Book" }
+vars = { arts = "arts" }
+
+[options.g-estilo.choices.pixel]
+name = { pt_BR = "Console pixelado", en = "Pixel Console", es = "Consola pixelada" }
+vars = { arts = "arts-pixel", logo_y = 0.611, logo_sy = 0.619, logo_hy1 = 0.60475, logo_hy2 = 0.61725 }
+
+[options.h-metadata]
+name = { pt_BR = "Informações do jogo", en = "Metadata", es = "Información del juego" }
+default = "on"
+order = ["on", "off"]
+
+[options.h-metadata.choices.on]
+name = { pt_BR = "Ligadas", en = "On", es = "Sí" }
+vars = { meta = 1, meta_icone = 0.3 }
+
+[options.h-metadata.choices.off]
+name = { pt_BR = "Desligadas", en = "Off", es = "No" }
+vars = { meta = 0, meta_icone = 0, shot_y = 0.2, shot_h = 0.6 }
+
+[system.":archer-player".vars]
+conta = 0
+logo_y = 0.381
+logo_sy = 0.389
+logo_hy1 = 0.37475
+logo_hy2 = 0.38725
+
+[system."arquivos".vars]
+conta = 0
+logo_y = 0.381
+logo_sy = 0.389
+logo_hy1 = 0.37475
+logo_hy2 = 0.38725
+
+[view.lista]
+name = { en = "Art Book", pt_BR = "Art Book", es = "Art Book" }
+
+[[view.lista.systems.el]]
+id = "fundo"
+kind = "image"
+src = "${fundo_img}"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fit = "stretch"
+tint = "$tinta"
+opacity = "$fundo_op"
+z = -10
+
+[[view.lista.systems.el]]
+id = "arts"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+rect = { x = -0.171875, y = 0.0, w = 1.34375, h = 1.0 }
+visible = "$visiveis"
+spacing = "$passo"
+item = { image = ["${arts}/${system}.png", "${arts}/${item}.png", "${arts}/${item.name}.png", "${arts}/_default.png"], text = "", w = 0.328125, h = 1.0, tint = "$tom" }
+opacity = 1.0
+selected = { scale = 1.0, opacity = 1.0, tint = "$tom_sel" }
+loop = true
+repeat = true
+z = 0
+
+[[view.lista.systems.el]]
+id = "logo-sombra"
+kind = "image"
+src = ["logos/${system.name}.png", "logos/${system}.png", "system.logo"]
+tint = "#000000"
+opacity = "$logo_sombra"
+rect = { x = 0.175, y = "$logo_sy", w = 0.6625, h = 0.2208 }
+fit = "contain"
+align = "center"
+select = { duration = 0.2 }
+z = 9
+
+[[view.lista.systems.el]]
+id = "logo-halo1"
+kind = "image"
+src = ["logos/${system.name}.png", "logos/${system}.png", "system.logo"]
+tint = "#FFFFFF"
+opacity = "$halo"
+rect = { x = 0.16406, y = "$logo_hy1", w = 0.6625, h = 0.2208 }
+fit = "contain"
+align = "center"
+select = { duration = 0.2 }
+z = 9
+
+[[view.lista.systems.el]]
+id = "logo-halo2"
+kind = "image"
+src = ["logos/${system.name}.png", "logos/${system}.png", "system.logo"]
+tint = "#FFFFFF"
+opacity = "$halo"
+rect = { x = 0.17344, y = "$logo_hy1", w = 0.6625, h = 0.2208 }
+fit = "contain"
+align = "center"
+select = { duration = 0.2 }
+z = 9
+
+[[view.lista.systems.el]]
+id = "logo-halo3"
+kind = "image"
+src = ["logos/${system.name}.png", "logos/${system}.png", "system.logo"]
+tint = "#FFFFFF"
+opacity = "$halo"
+rect = { x = 0.16406, y = "$logo_hy2", w = 0.6625, h = 0.2208 }
+fit = "contain"
+align = "center"
+select = { duration = 0.2 }
+z = 9
+
+[[view.lista.systems.el]]
+id = "logo-halo4"
+kind = "image"
+src = ["logos/${system.name}.png", "logos/${system}.png", "system.logo"]
+tint = "#FFFFFF"
+opacity = "$halo"
+rect = { x = 0.17344, y = "$logo_hy2", w = 0.6625, h = 0.2208 }
+fit = "contain"
+align = "center"
+select = { duration = 0.2 }
+z = 9
+
+[[view.lista.systems.el]]
+id = "logo"
+kind = "image"
+src = ["logos/${system.name}.png", "logos/${system}.png", "system.logo"]
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.0875, upper = true, align = "center", color = "$status_cor", shadow = { color = "$status_sombra", x = 0.003, y = 0.004 } }
+tint = "$logo_menu"
+rect = { x = 0.16875, y = "$logo_y", w = 0.6625, h = 0.2208 }
+fit = "contain"
+align = "center"
+select = { duration = 0.2 }
+z = 10
+
+[[view.lista.systems.el]]
+id = "count"
+kind = "text"
+text = "${system.count} GAMES AVAILABLE"
+when = { has = "system.count" }
+rect = { x = 0.2, y = 0.925, w = 0.6, h = 0.046 }
+align = "center"
+size = 0.0271
+color = "#FFFFFF"
+shadow = { color = "#000000CC", x = 0.003, y = 0.004 }
+opacity = "$conta"
+z = 10
+
+[[view.lista.systems.el]]
+id = "bat-sombra"
+kind = "systemstatus"
+rect = { x = 0.0355, y = 0.0383, w = 0.13, h = 0.05 }
+align = "left"
+percent = true
+icons = "battery"
+entries = ["battery"]
+color = "$status_sombra"
+opacity = "$bateria"
+z = 19
+
+[[view.lista.systems.el]]
+id = "battery"
+kind = "systemstatus"
+rect = { x = 0.033, y = 0.035, w = 0.13, h = 0.05 }
+align = "left"
+percent = true
+icons = "battery"
+entries = ["battery"]
+color = "$status_cor"
+opacity = "$bateria"
+z = 20
+
+[[view.lista.systems.el]]
+id = "hora"
+kind = "text"
+text = "${clock}"
+rect = { x = 0.855, y = 0.027, w = 0.125, h = 0.066 }
+align = "center"
+font = "bold"
+size = 0.038
+color = "$status_cor"
+shadow = { color = "$status_sombra", x = 0.004, y = 0.004 }
+opacity = "$relogio"
+z = 20
+
+[[view.lista.games.el]]
+id = "fundo"
+kind = "image"
+src = "${fundo_img}"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fit = "stretch"
+tint = "$tinta"
+opacity = "$fundo_op"
+z = -10
+
+[[view.lista.games.el]]
+id = "left"
+kind = "rect"
+rect = { x = 0, y = 0, w = 0.5, h = 1 }
+fill = "$painel"
+
+[[view.lista.games.el]]
+id = "info-bg"
+kind = "rect"
+rect = { x = 0.5, y = 0.7, w = 0.5, h = 0.3 }
+fill = "$painel2"
+z = 1
+opacity = "$meta"
+
+[[view.lista.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.5, y = "$shot_y", w = 0.5, h = "$shot_h" }
+fit = "contain"
+z = 2
+
+[[view.lista.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.09375, y = 0.11, w = 0.3125, h = 0.095 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+opacity = 0.67
+
+[[view.lista.games.el]]
+id = "list"
+kind = "list"
+rect = { x = 0.0547, y = 0.2302, w = 0.3906, h = 0.725 }
+row = 0.060417
+gap = 0.0
+size = 0.039583
+selected_size = 0.039583
+font = "fonts/Oxygen-Bold.ttf"
+color = "$lista_off"
+selected = { fill = "#00000000", color = "$lista_on" }
+scroll = "center"
+radius = 0.0
+cut = true
+marquee = true
+favorite = "before"
+z = 5
+
+[[view.lista.games.el]]
+id = "rating"
+kind = "rating"
+rect = { x = 0.5281, y = 0.714, w = 0.17, h = 0.042 }
+color = "$icone"
+spacing = 0.002
+z = 6
+opacity = "$meta"
+
+[[view.lista.games.el]]
+id = "date-icon"
+kind = "image"
+src = "icons-ab/releasedate.png"
+tint = "$icone"
+opacity = "$meta_icone"
+rect = { x = 0.7453, y = 0.712, w = 0.0313, h = 0.0417 }
+when = { has = "game.date" }
+z = 6
+
+[[view.lista.games.el]]
+id = "date"
+kind = "text"
+text = "${game.date}"
+font = "bold"
+size = 0.0292
+color = "$info_dim"
+rect = { x = 0.7813, y = 0.712, w = 0.19, h = 0.0417 }
+z = 6
+opacity = "$meta"
+
+[[view.lista.games.el]]
+id = "players-icon"
+kind = "image"
+src = "icons-ab/players.png"
+tint = "$icone"
+opacity = "$meta_icone"
+rect = { x = 0.7453, y = 0.752, w = 0.0313, h = 0.0417 }
+when = { has = "game.players.count" }
+z = 6
+
+[[view.lista.games.el]]
+id = "players"
+kind = "text"
+text = "${game.players.count}"
+font = "bold"
+size = 0.0292
+color = "$info_dim"
+rect = { x = 0.7813, y = 0.752, w = 0.19, h = 0.0417 }
+z = 6
+opacity = "$meta"
+
+[[view.lista.games.el]]
+id = "description"
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.5266, y = 0.806, w = 0.446, h = 0.165 }
+size = 0.0355
+line = 1.28
+wrap = true
+long_text = "roll"
+color = "$txt_info"
+z = 6
+opacity = "$meta"
+
+[[view.lista.games.el]]
+id = "bat-sombra"
+kind = "systemstatus"
+rect = { x = 0.0355, y = 0.0383, w = 0.13, h = 0.05 }
+align = "left"
+percent = true
+icons = "battery"
+entries = ["battery"]
+color = "$status_sombra"
+opacity = "$bateria"
+z = 19
+
+[[view.lista.games.el]]
+id = "battery"
+kind = "systemstatus"
+rect = { x = 0.033, y = 0.035, w = 0.13, h = 0.05 }
+align = "left"
+percent = true
+icons = "battery"
+entries = ["battery"]
+color = "$status_cor"
+opacity = "$bateria"
+z = 20
+
+[[view.lista.games.el]]
+id = "hora"
+kind = "text"
+text = "${clock}"
+rect = { x = 0.855, y = 0.027, w = 0.125, h = 0.066 }
+align = "center"
+font = "bold"
+size = 0.038
+color = "$status_cor"
+shadow = { color = "$status_sombra", x = 0.004, y = 0.004 }
+opacity = "$relogio"
+z = 20
+
+[view.grade]
+name = { pt_BR = "Grade de capas", en = "Cover grid", es = "Cuadrícula" }
+base = "lista"
+
+[view.grade.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.grade.games.el]]
+id = "veu"
+kind = "rect"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fill = "$painel"
+opacity = "$veu"
+z = -5
+
+[[view.grade.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.3, y = 0.028, w = 0.4, h = 0.085 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+
+[[view.grade.games.el]]
+id = "capas"
+kind = "grid"
+of = "games"
+columns = 3
+rows = 3
+rect = { x = 0.025, y = 0.155, w = 0.575, h = 0.815 }
+spacing = 0.028
+item = { image = ["game.cover", "game.screenshot"], text = "${item.name}", size = 0.03, color = "#FFFFFF", wrap = true, fill = "#00000066" }
+opacity = 0.75
+selected = { scale = 1.1, opacity = 1.0, frame = { color = "$accent", width = 0.009 } }
+z = 5
+
+[[view.grade.games.el]]
+id = "titulo"
+kind = "text"
+text = "${game.name}"
+rect = { x = 0.62, y = 0.53, w = 0.355, h = 0.115 }
+align = "center"
+font = "bold"
+size = 0.038
+color = "$lista_on"
+fit_text = "shrink"
+z = 6
+
+[[view.grade.games.el]]
+id = "meta"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { x = 0.62, y = 0.65, w = 0.355, h = 0.042 }
+align = "center"
+size = 0.03
+color = "$info_dim"
+z = 6
+
+[[view.grade.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.62, y = 0.155, w = 0.355, h = 0.355 }
+fit = "contain"
+z = 2
+
+[[view.grade.games.el]]
+id = "description"
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.625, y = 0.71, w = 0.345, h = 0.255 }
+size = 0.031
+color = "$txt_info"
+z = 6
+line = 1.25
+wrap = true
+long_text = "roll"
+opacity = "$meta"
+
+[view.vitrine]
+name = { pt_BR = "Fileira (row)", en = "Row", es = "Fila" }
+base = "lista"
+
+[view.vitrine.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.vitrine.games.el]]
+id = "veu"
+kind = "rect"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fill = "$painel"
+opacity = "$veu"
+z = -5
+
+[[view.vitrine.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.3, y = 0.04, w = 0.4, h = 0.095 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+
+[[view.vitrine.games.el]]
+id = "fila"
+kind = "carousel"
+loop = true
+of = "games"
+axis = "horizontal"
+rect = { x = 0.0, y = 0.55, w = 1.0, h = 0.3 }
+visible = 3
+spacing = 0.3
+item = { image = ["game.cover", "game.screenshot"], text = "${item.name}", size = 0.03, color = "#FFFFFF", wrap = true, fill = "#00000066", w = 0.19, h = 0.21 }
+opacity = 0.55
+selected = { scale = 1.3, opacity = 1.0 }
+reflection = 0.0
+z = 5
+
+[[view.vitrine.games.el]]
+id = "titulo"
+kind = "text"
+text = "${game.name}"
+rect = { x = 0.05, y = 0.865, w = 0.9, h = 0.07 }
+align = "center"
+font = "bold"
+size = 0.045
+color = "$lista_on"
+fit_text = "shrink"
+z = 6
+
+[[view.vitrine.games.el]]
+id = "meta"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { x = 0.05, y = 0.94, w = 0.9, h = 0.04 }
+align = "center"
+size = 0.03
+color = "$info_dim"
+z = 6
+
+[[view.vitrine.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.04, y = 0.155, w = 0.48, h = 0.385 }
+fit = "contain"
+z = 2
+
+[[view.vitrine.games.el]]
+id = "description"
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.55, y = 0.17, w = 0.41, h = 0.355 }
+size = 0.033
+color = "$txt_info"
+z = 6
+line = 1.25
+wrap = true
+long_text = "roll"
+opacity = "$meta"
+
+[view.cheia]
+name = { pt_BR = "Lista completa", en = "Full list", es = "Lista completa" }
+base = "lista"
+
+[view.cheia.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.cheia.games.el]]
+id = "veu"
+kind = "rect"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fill = "$painel"
+opacity = "$veu"
+z = -5
+
+[[view.cheia.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.3, y = 0.028, w = 0.4, h = 0.095 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+
+[[view.cheia.games.el]]
+id = "list"
+kind = "list"
+rect = { x = 0.03, y = 0.155, w = 0.54, h = 0.815 }
+row = 0.066
+size = 0.038
+selected_size = 0.042
+radius = 0.008
+font = "fonts/Oxygen-Bold.ttf"
+color = "$text2"
+selected = { fill = "$accent", color = "$accent_text" }
+scroll = "center"
+marquee = true
+favorite = "before"
+z = 5
+
+[[view.cheia.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.595, y = 0.155, w = 0.38, h = 0.38 }
+fit = "contain"
+z = 2
+
+[[view.cheia.games.el]]
+id = "meta"
+kind = "text"
+text = "${game.year}  ${game.genre}"
+rect = { x = 0.595, y = 0.555, w = 0.38, h = 0.045 }
+size = 0.031
+color = "$info_dim"
+z = 6
+align = "center"
+opacity = "$meta"
+
+[[view.cheia.games.el]]
+id = "description"
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.6, y = 0.62, w = 0.37, h = 0.345 }
+size = 0.032
+color = "$txt_info"
+z = 6
+line = 1.25
+wrap = true
+long_text = "roll"
+opacity = "$meta"
+
+[view.roda]
+name = { pt_BR = "Roda", en = "Wheel", es = "Rueda" }
+base = "lista"
+
+[view.roda.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.roda.games.el]]
+id = "veu"
+kind = "rect"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fill = "$painel"
+opacity = "$veu"
+z = -5
+
+[[view.roda.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.47, y = 0.14, w = 0.5, h = 0.52 }
+fit = "contain"
+z = 2
+
+[[view.roda.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.53, y = 0.69, w = 0.38, h = 0.085 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+
+[[view.roda.games.el]]
+id = "roda"
+kind = "carousel"
+of = "games"
+axis = "vertical"
+rect = { x = 0.02, y = 0.11, w = 0.43, h = 0.86 }
+visible = 7
+spacing = 0.115
+wheel = { angle = 7, pivot = [-2.6, 0.5] }
+item = { image = ["game.logo"], text = "${item.name}", font = "fonts/Oxygen-Bold.ttf", size = 0.036, color = "$lista_on", wrap = true, w = 0.36, h = 0.1 }
+opacity = 0.4
+selected = { scale = 1.12, opacity = 1.0 }
+z = 5
+
+[[view.roda.games.el]]
+id = "description"
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.49, y = 0.795, w = 0.47, h = 0.175 }
+size = 0.031
+line = 1.25
+wrap = true
+long_text = "roll"
+color = "$txt_info"
+z = 6
+opacity = "$meta"
+
+[view.cinema]
+name = { pt_BR = "Cinema", en = "Cinema", es = "Cine" }
+base = "lista"
+
+[view.cinema.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.cinema.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fit = "cover"
+z = 1
+
+[[view.cinema.games.el]]
+id = "faixa"
+kind = "rect"
+rect = { x = 0, y = 0.66, w = 1, h = 0.34 }
+fill = "#000000C0"
+z = 3
+
+[[view.cinema.games.el]]
+id = "fila"
+kind = "carousel"
+loop = true
+of = "games"
+axis = "horizontal"
+rect = { x = 0, y = 0.675, w = 1, h = 0.19 }
+visible = 3
+spacing = 0.33
+item = { image = ["game.logo"], text = "${item.name}", font = "fonts/Oxygen-Bold.ttf", size = 0.034, color = "#FFFFFF", wrap = true, w = 0.26, h = 0.13 }
+opacity = 0.45
+selected = { scale = 1.25, opacity = 1.0 }
+z = 5
+
+[[view.cinema.games.el]]
+id = "meta"
+kind = "text"
+text = "${game.year}  ${game.genre}"
+rect = { x = 0.05, y = 0.875, w = 0.9, h = 0.042 }
+size = 0.03
+color = "#CCCCCC"
+z = 6
+align = "center"
+opacity = "$meta"
+
+[[view.cinema.games.el]]
+id = "contador"
+kind = "text"
+text = "${list.index} / ${list.total}"
+rect = { x = 0.05, y = 0.93, w = 0.9, h = 0.042 }
+size = 0.028
+color = "#999999"
+z = 6
+align = "center"
+
+[view.estante]
+name = { pt_BR = "Estante", en = "Shelf", es = "Estante" }
+base = "lista"
+
+[view.estante.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.estante.games.el]]
+id = "veu"
+kind = "rect"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fill = "$painel"
+opacity = "$veu"
+z = -5
+
+[[view.estante.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.3, y = 0.028, w = 0.4, h = 0.095 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+
+[[view.estante.games.el]]
+id = "capas"
+kind = "carousel"
+loop = true
+of = "games"
+axis = "vertical"
+rect = { x = 0.03, y = 0.14, w = 0.29, h = 0.84 }
+visible = 3
+spacing = 0.29
+item = { image = ["game.cover", "game.screenshot"], text = "${item.name}", size = 0.03, color = "#FFFFFF", wrap = true, fill = "#00000066", w = 0.22, h = 0.25 }
+opacity = 0.45
+selected = { scale = 1.15, opacity = 1.0 }
+z = 5
+
+[[view.estante.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.36, y = 0.155, w = 0.61, h = 0.5 }
+fit = "contain"
+z = 2
+
+[[view.estante.games.el]]
+id = "titulo"
+kind = "text"
+text = "${game.name}"
+rect = { x = 0.36, y = 0.675, w = 0.61, h = 0.07 }
+size = 0.045
+color = "$lista_on"
+z = 6
+font = "bold"
+align = "center"
+fit_text = "shrink"
+
+[[view.estante.games.el]]
+id = "meta"
+kind = "text"
+text = "${game.year}  ${game.genre}"
+rect = { x = 0.36, y = 0.75, w = 0.61, h = 0.04 }
+size = 0.03
+color = "$info_dim"
+z = 6
+align = "center"
+opacity = "$meta"
+
+[[view.estante.games.el]]
+id = "description"
+kind = "text"
+text = "${game.description}"
+rect = { x = 0.38, y = 0.81, w = 0.57, h = 0.16 }
+size = 0.032
+color = "$txt_info"
+z = 6
+line = 1.25
+wrap = true
+long_text = "roll"
+opacity = "$meta"
+
+[view.tv]
+name = { pt_BR = "TV", en = "TV", es = "TV" }
+base = "lista"
+
+[view.tv.games]
+remove = ["left", "info-bg", "shot", "logo", "list", "rating", "date-icon", "date", "players-icon", "players", "description"]
+
+[[view.tv.games.el]]
+id = "veu"
+kind = "rect"
+rect = { x = 0, y = 0, w = 1, h = 1 }
+fill = "$painel"
+opacity = "$veu"
+z = -5
+
+[[view.tv.games.el]]
+id = "logo"
+kind = "image"
+src = "system.logo"
+fallback_text = { text = "${system.name}", font = "fonts/ChangaOne-Italic.ttf", size = 0.05, upper = true, align = "center", color = "$lista_on" }
+rect = { x = 0.3, y = 0.028, w = 0.4, h = 0.095 }
+fit = "contain"
+align = "center"
+tint = "$logo_tint"
+z = 5
+
+[[view.tv.games.el]]
+id = "shot"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+delay = 1
+rect = { x = 0.18, y = 0.145, w = 0.64, h = 0.48 }
+fit = "contain"
+z = 2
+
+[[view.tv.games.el]]
+id = "list"
+kind = "list"
+rect = { x = 0.08, y = 0.65, w = 0.84, h = 0.33 }
+row = 0.066
+size = 0.038
+selected_size = 0.042
+radius = 0.008
+font = "fonts/Oxygen-Bold.ttf"
+color = "$text2"
+selected = { fill = "$accent", color = "$accent_text" }
+scroll = "center"
+marquee = true
+favorite = "before"
+z = 5
+
